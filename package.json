@@ -1,0 +1,37 @@
+{
+  "name": "grok-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server that gives any agent access to Grok (xAI): ask, code review, error explanation and summarization.",
+  "type": "module",
+  "bin": {
+    "grok-mcp-server": "bin/grok-mcp-server.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "start": "node bin/grok-mcp-server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "grok",
+    "xai",
+    "mcp",
+    "model-context-protocol",
+    "agents",
+    "llm-tools"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myn4ki/grok-mcp-server.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://github.com/myn4ki/grok-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/myn4ki/grok-mcp-server/issues"
+  }
+}
