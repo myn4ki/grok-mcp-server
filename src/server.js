@@ -67,7 +67,8 @@ export function startStdioServer({ input = process.stdin, output = process.stdou
   const send = (message) => output.write(`${JSON.stringify(message)}\n`);
   const rl = createInterface({ input, crlfDelay: Infinity });
 
-  rl.on('line', async (line) => {
+  rl.on('line', async (raw) => {
+    const line = raw.replace(/^﻿/, ''); // some shells prepend a byte-order mark
     if (!line.trim()) return;
     let msg;
     try {
